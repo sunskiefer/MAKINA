@@ -1,0 +1,2247 @@
+{
+ "params": [
+  {
+   "key": "p1",
+   "name": "SOUND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "p2",
+   "name": "SOUND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "p3",
+   "name": "SOUND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "p4",
+   "name": "SOUND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "p5",
+   "name": "SOUND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "p6",
+   "name": "SOUND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "p7",
+   "name": "SOUND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "p8",
+   "name": "SOUND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "e1",
+   "name": "EFFECT 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "e2",
+   "name": "EFFECT 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "e3",
+   "name": "EFFECT 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "e4",
+   "name": "EFFECT 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "e5",
+   "name": "EFFECT 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "e6",
+   "name": "EFFECT 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "e7",
+   "name": "EFFECT 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "lvl",
+   "name": "TRACK LEVEL",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "sel",
+   "name": "SELECT / GATE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "dynamic_name": true
+  },
+  {
+   "key": "vel",
+   "name": "VELOCITY",
+   "min": 0,
+   "max": 1,
+   "default": 0.79
+  },
+  {
+   "key": "srnd_amt",
+   "name": "STEP RND AMT",
+   "options": [
+    "0%",
+    "10%",
+    "20%",
+    "30%",
+    "40%",
+    "50%",
+    "60%",
+    "70%",
+    "80%",
+    "90%",
+    "100%"
+   ],
+   "default": 5
+  },
+  {
+   "key": "rnd_amt",
+   "name": "SOUND RND AMT",
+   "options": [
+    "0%",
+    "10%",
+    "20%",
+    "30%",
+    "40%",
+    "50%",
+    "60%",
+    "70%",
+    "80%",
+    "90%",
+    "100%"
+   ],
+   "default": 5
+  },
+  {
+   "key": "fx_sel",
+   "name": "FX",
+   "options": [
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "machine",
+   "name": "MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "disp1",
+   "name": "DISPLAY 1",
+   "options": [
+    "_",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "-",
+    "+",
+    "/"
+   ],
+   "default": 0
+  },
+  {
+   "key": "disp2",
+   "name": "DISPLAY 2",
+   "options": [
+    "_",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "-",
+    "+",
+    "/"
+   ],
+   "default": 0
+  },
+  {
+   "key": "disp3",
+   "name": "DISPLAY 3",
+   "options": [
+    "_",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "-",
+    "+",
+    "/"
+   ],
+   "default": 0
+  },
+  {
+   "key": "dot1",
+   "name": "DOT 1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "dot2",
+   "name": "DOT 2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "dot3",
+   "name": "DOT 3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "fx_mach",
+   "name": "FX MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 13
+  },
+  {
+   "key": "fx_trk",
+   "name": "FX NUMBER",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "default": 0
+  },
+  {
+   "key": "trk1",
+   "name": "TRACK 1",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk2",
+   "name": "TRACK 2",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk3",
+   "name": "TRACK 3",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk4",
+   "name": "TRACK 4",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk5",
+   "name": "TRACK 5",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk6",
+   "name": "TRACK 6",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk7",
+   "name": "TRACK 7",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk8",
+   "name": "TRACK 8",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk9",
+   "name": "TRACK 9",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk10",
+   "name": "TRACK 10",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk11",
+   "name": "TRACK 11",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk12",
+   "name": "TRACK 12",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk13",
+   "name": "TRACK 13",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk14",
+   "name": "TRACK 14",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk15",
+   "name": "TRACK 15",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "trk16",
+   "name": "TRACK 16",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "link",
+   "name": "LINK",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute",
+   "name": "MUTE",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "shift",
+   "name": "SHIFT",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "play",
+   "name": "PLAY",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "stop",
+   "name": "STOP",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "rec",
+   "name": "REC",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "barl",
+   "name": "BAR <",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "barr",
+   "name": "BAR >",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "octd",
+   "name": "-1 OCT",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "octu",
+   "name": "+1 OCT",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "tap",
+   "name": "TAP",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st1",
+   "name": "STEP 1 / VEL",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st2",
+   "name": "STEP 2",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st3",
+   "name": "STEP 3",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st4",
+   "name": "STEP 4",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st5",
+   "name": "STEP 5 / LAST",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st6",
+   "name": "STEP 6 / MODE",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st7",
+   "name": "STEP 7 / TRNS",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st8",
+   "name": "STEP 8 / SCAL",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st9",
+   "name": "STEP 9 / ARP",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st10",
+   "name": "STEP 10",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st11",
+   "name": "STEP 11 / RND",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st12",
+   "name": "STEP 12 / CLR",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st13",
+   "name": "STEP 13 / COPY",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st14",
+   "name": "STEP 14 / PSTE",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st15",
+   "name": "STEP 15 / BANK",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "st16",
+   "name": "STEP 16 / PATT",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "srnd",
+   "name": "STEP RANDOM",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "rnd",
+   "name": "SOUND RANDOM",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "panic",
+   "name": "PANIC",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "va_trk",
+   "name": "VOICE A TRACK",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "va_mach",
+   "name": "VOICE A MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "va_p1",
+   "name": "VOICE A PARAM 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_p2",
+   "name": "VOICE A PARAM 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_p3",
+   "name": "VOICE A PARAM 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_p4",
+   "name": "VOICE A PARAM 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_p5",
+   "name": "VOICE A PARAM 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_p6",
+   "name": "VOICE A PARAM 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_p7",
+   "name": "VOICE A PARAM 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_p8",
+   "name": "VOICE A PARAM 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m1",
+   "name": "VOICE A AMD",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m2",
+   "name": "VOICE A AMF",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m3",
+   "name": "VOICE A EQF",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m4",
+   "name": "VOICE A EQG",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m5",
+   "name": "VOICE A FLTF",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m6",
+   "name": "VOICE A FLTW",
+   "min": 0,
+   "max": 1,
+   "default": 1.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m7",
+   "name": "VOICE A FLTQ",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_m8",
+   "name": "VOICE A SRR",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "va_snd",
+   "name": "VOICE A SOUND",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "vb_trk",
+   "name": "VOICE B TRACK",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "default": 1,
+   "refresh_display": true
+  },
+  {
+   "key": "vb_mach",
+   "name": "VOICE B MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "vb_p1",
+   "name": "VOICE B PARAM 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_p2",
+   "name": "VOICE B PARAM 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_p3",
+   "name": "VOICE B PARAM 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_p4",
+   "name": "VOICE B PARAM 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_p5",
+   "name": "VOICE B PARAM 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_p6",
+   "name": "VOICE B PARAM 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_p7",
+   "name": "VOICE B PARAM 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_p8",
+   "name": "VOICE B PARAM 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m1",
+   "name": "VOICE B AMD",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m2",
+   "name": "VOICE B AMF",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m3",
+   "name": "VOICE B EQF",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m4",
+   "name": "VOICE B EQG",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m5",
+   "name": "VOICE B FLTF",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m6",
+   "name": "VOICE B FLTW",
+   "min": 0,
+   "max": 1,
+   "default": 1.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m7",
+   "name": "VOICE B FLTQ",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_m8",
+   "name": "VOICE B SRR",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true,
+   "dynamic_display": true
+  },
+  {
+   "key": "vb_snd",
+   "name": "VOICE B SOUND",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "va_mprev",
+   "name": "VOICE A MACHINE <",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "va_mnext",
+   "name": "VOICE A MACHINE >",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "va_sprev",
+   "name": "VOICE A SOUND <",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "va_snext",
+   "name": "VOICE A SOUND >",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "vb_mprev",
+   "name": "VOICE B MACHINE <",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "vb_mnext",
+   "name": "VOICE B MACHINE >",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "vb_sprev",
+   "name": "VOICE B SOUND <",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "vb_snext",
+   "name": "VOICE B SOUND >",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "readout",
+   "name": "READOUT",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mix_bank",
+   "name": "MIXER BANK",
+   "options": [
+    "1-8",
+    "9-16"
+   ],
+   "default": 0,
+   "refresh_display": true
+  },
+  {
+   "key": "mx_lvl1",
+   "name": "LEVEL 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_lvl2",
+   "name": "LEVEL 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_lvl3",
+   "name": "LEVEL 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_lvl4",
+   "name": "LEVEL 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_lvl5",
+   "name": "LEVEL 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_lvl6",
+   "name": "LEVEL 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_lvl7",
+   "name": "LEVEL 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_lvl8",
+   "name": "LEVEL 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan1",
+   "name": "PAN 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan2",
+   "name": "PAN 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan3",
+   "name": "PAN 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan4",
+   "name": "PAN 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan5",
+   "name": "PAN 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan6",
+   "name": "PAN 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan7",
+   "name": "PAN 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_pan8",
+   "name": "PAN 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec1",
+   "name": "ECHO SEND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec2",
+   "name": "ECHO SEND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec3",
+   "name": "ECHO SEND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec4",
+   "name": "ECHO SEND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec5",
+   "name": "ECHO SEND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec6",
+   "name": "ECHO SEND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec7",
+   "name": "ECHO SEND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_ec8",
+   "name": "ECHO SEND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv1",
+   "name": "REVERB SEND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv2",
+   "name": "REVERB SEND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv3",
+   "name": "REVERB SEND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv4",
+   "name": "REVERB SEND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv5",
+   "name": "REVERB SEND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv6",
+   "name": "REVERB SEND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv7",
+   "name": "REVERB SEND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rv8",
+   "name": "REVERB SEND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc1",
+   "name": "SIDECHAIN SEND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc2",
+   "name": "SIDECHAIN SEND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc3",
+   "name": "SIDECHAIN SEND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc4",
+   "name": "SIDECHAIN SEND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc5",
+   "name": "SIDECHAIN SEND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc6",
+   "name": "SIDECHAIN SEND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc7",
+   "name": "SIDECHAIN SEND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_sc8",
+   "name": "SIDECHAIN SEND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg1",
+   "name": "FILTER SEND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg2",
+   "name": "FILTER SEND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg3",
+   "name": "FILTER SEND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg4",
+   "name": "FILTER SEND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg5",
+   "name": "FILTER SEND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg6",
+   "name": "FILTER SEND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg7",
+   "name": "FILTER SEND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_fg8",
+   "name": "FILTER SEND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr1",
+   "name": "CRUSHER SEND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr2",
+   "name": "CRUSHER SEND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr3",
+   "name": "CRUSHER SEND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr4",
+   "name": "CRUSHER SEND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr5",
+   "name": "CRUSHER SEND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr6",
+   "name": "CRUSHER SEND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr7",
+   "name": "CRUSHER SEND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cr8",
+   "name": "CRUSHER SEND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl1",
+   "name": "CRUSH LT SEND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl2",
+   "name": "CRUSH LT SEND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl3",
+   "name": "CRUSH LT SEND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl4",
+   "name": "CRUSH LT SEND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl5",
+   "name": "CRUSH LT SEND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl6",
+   "name": "CRUSH LT SEND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl7",
+   "name": "CRUSH LT SEND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_cl8",
+   "name": "CRUSH LT SEND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn1",
+   "name": "RESSON SEND 1",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn2",
+   "name": "RESSON SEND 2",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn3",
+   "name": "RESSON SEND 3",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn4",
+   "name": "RESSON SEND 4",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn5",
+   "name": "RESSON SEND 5",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn6",
+   "name": "RESSON SEND 6",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn7",
+   "name": "RESSON SEND 7",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mx_rn8",
+   "name": "RESSON SEND 8",
+   "min": 0,
+   "max": 1,
+   "default": 0.0,
+   "dynamic_name": true
+  },
+  {
+   "key": "mix_master",
+   "name": "MASTER",
+   "min": 0,
+   "max": 1,
+   "default": 0.8
+  },
+  {
+   "key": "mx_mach1",
+   "name": "STRIP 1 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mx_mach2",
+   "name": "STRIP 2 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mx_mach3",
+   "name": "STRIP 3 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mx_mach4",
+   "name": "STRIP 4 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mx_mach5",
+   "name": "STRIP 5 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mx_mach6",
+   "name": "STRIP 6 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mx_mach7",
+   "name": "STRIP 7 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mx_mach8",
+   "name": "STRIP 8 MACHINE",
+   "options": [
+    "SISMO",
+    "ATLANTIS",
+    "BLEEPS",
+    "ERRANT",
+    "DUB STAB",
+    "SWARM",
+    "REESE",
+    "RISER",
+    "NOISE",
+    "PULSO",
+    "PIZZA",
+    "BREATH",
+    "WAVETABLE",
+    "ECHO",
+    "REVERB",
+    "SIDECHAIN",
+    "FILTER",
+    "CRUSHER",
+    "CRUSH LT",
+    "RESSON"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mute1",
+   "name": "MUTE 1",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute2",
+   "name": "MUTE 2",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute3",
+   "name": "MUTE 3",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute4",
+   "name": "MUTE 4",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute5",
+   "name": "MUTE 5",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute6",
+   "name": "MUTE 6",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute7",
+   "name": "MUTE 7",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mute8",
+   "name": "MUTE 8",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo1",
+   "name": "SOLO 1",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo2",
+   "name": "SOLO 2",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo3",
+   "name": "SOLO 3",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo4",
+   "name": "SOLO 4",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo5",
+   "name": "SOLO 5",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo6",
+   "name": "SOLO 6",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo7",
+   "name": "SOLO 7",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "solo8",
+   "name": "SOLO 8",
+   "display": "string",
+   "min": 0,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "kit",
+   "name": "KIT",
+   "options": [
+    "MAKINA",
+    "DUB ROOM",
+    "ACID FLOOR",
+    "BROKEN",
+    "RUMBLE",
+    "WAREHOUSE",
+    "SPARSE",
+    "HALF STEP",
+    "BLEEPS",
+    "SWARMS",
+    "WAVETABLES",
+    "PIZZERIA",
+    "STABS",
+    "NOISE FLOOR",
+    "CRUSHED",
+    "RESONANT"
+   ],
+   "default": 0,
+   "refresh_display": true
+  }
+ ]
+}

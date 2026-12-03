@@ -1,0 +1,320 @@
+[
+ {
+  "tag": "SI",
+  "name": "SISMO RUMBLE",
+  "efx": false,
+  "version": "0.9",
+  "params": [
+   "PTCH",
+   "TAIL",
+   "WEIG",
+   "GRIT",
+   "BRT",
+   "PUMP",
+   "GRV",
+   "VAR"
+  ]
+ },
+ {
+  "tag": "AT",
+  "name": "MINI ATLANTIS",
+  "efx": false,
+  "version": "0.8",
+  "params": [
+   "PTCH",
+   "SCAL",
+   "KEY",
+   "WAVE",
+   "CUT",
+   "RES",
+   "ENV",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "BL",
+  "name": "BLEEPS FM",
+  "efx": false,
+  "version": "0.5",
+  "params": [
+   "PTCH",
+   "SCAL",
+   "KEY",
+   "RATI",
+   "FM",
+   "DTUN",
+   "FDEC",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "ER",
+  "name": "ERRANT VOICE",
+  "efx": false,
+  "version": "0.1",
+  "params": [
+   "PTCH",
+   "SUB",
+   "SHAP",
+   "GRIT",
+   "LPF",
+   "RESO",
+   "FENV",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "ST",
+  "name": "DUB STAB",
+  "efx": false,
+  "version": "0.6",
+  "params": [
+   "PTCH",
+   "CHRD",
+   "SHPE",
+   "DRIV",
+   "CUT",
+   "RES",
+   "ENV",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "SW",
+  "name": "SWARM",
+  "efx": false,
+  "version": "0.3",
+  "params": [
+   "PTCH",
+   "SPRD",
+   "INTV",
+   "WAVE",
+   "CUT",
+   "MOVE",
+   "ATK",
+   "REL"
+  ]
+ },
+ {
+  "tag": "RS",
+  "name": "REESE",
+  "efx": false,
+  "version": "0.4",
+  "params": [
+   "PTCH",
+   "SCAL",
+   "KEY",
+   "DTUN",
+   "CUT",
+   "RES",
+   "ENV",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "NS",
+  "name": "NOISE RISER",
+  "efx": false,
+  "version": "0.2",
+  "params": [
+   "MODE",
+   "LEN",
+   "FROM",
+   "TO",
+   "RES",
+   "COLR",
+   "CURV",
+   "STUT"
+  ]
+ },
+ {
+  "tag": "NL",
+  "name": "NOISE LITE",
+  "efx": false,
+  "version": "0.1",
+  "params": [
+   "MODE",
+   "LEN",
+   "FROM",
+   "TO",
+   "CURV",
+   "LVL"
+  ]
+ },
+ {
+  "tag": "PU",
+  "name": "PULSO",
+  "efx": false,
+  "version": "0.2",
+  "params": [
+   "PTCH",
+   "SCAL",
+   "KEY",
+   "PW",
+   "SYNC",
+   "RING",
+   "PWM",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "PZ",
+  "name": "PIZZA",
+  "efx": false,
+  "version": "0.2",
+  "params": [
+   "PTCH",
+   "RATI",
+   "FM",
+   "FOLD",
+   "LPF",
+   "WAVE",
+   "EMOD",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "BR",
+  "name": "BREATH",
+  "efx": false,
+  "version": "0.2",
+  "params": [
+   "PTCH",
+   "SPRD",
+   "INTV",
+   "WAVE",
+   "CUT",
+   "MOVE",
+   "BRTH",
+   "REL"
+  ]
+ },
+ {
+  "tag": "WT",
+  "name": "WAVETABLE",
+  "efx": false,
+  "version": "0.8",
+  "params": [
+   "PTCH",
+   "BANK",
+   "POS",
+   "DRFT",
+   "CUT",
+   "DTUN",
+   "ATK",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "EC",
+  "name": "DIRTY ECHO",
+  "efx": true,
+  "version": "0.7",
+  "params": [
+   "TIME",
+   "FB",
+   "LOFI",
+   "DRIV",
+   "DAMP",
+   "LOW",
+   "FEEL",
+   "TRK"
+  ]
+ },
+ {
+  "tag": "RV",
+  "name": "DIRTY REVERB",
+  "efx": true,
+  "version": "0.7",
+  "params": [
+   "L4",
+   "L3",
+   "L2",
+   "L1",
+   "SIZE",
+   "DEC",
+   "TONE",
+   "DIRT"
+  ]
+ },
+ {
+  "tag": "SC",
+  "name": "SIDECHAIN",
+  "efx": true,
+  "version": "0.3",
+  "params": [
+   "L4",
+   "L3",
+   "L2",
+   "L1",
+   "DPTH",
+   "HOLD",
+   "REL",
+   "CURV"
+  ]
+ },
+ {
+  "tag": "FG",
+  "name": "GROOVE FILTER",
+  "efx": true,
+  "version": "0.1",
+  "params": [
+   "CUT",
+   "RES",
+   "MODE",
+   "ENV",
+   "ATK",
+   "DEC",
+   "DRIV",
+   "TRK"
+  ]
+ },
+ {
+  "tag": "CR",
+  "name": "CRUSHER",
+  "efx": true,
+  "version": "0.2",
+  "params": [
+   "TRK",
+   "BITS",
+   "RATE",
+   "DRIV",
+   "TONE",
+   "MIX",
+   "ENV",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "CL",
+  "name": "CRUSHER LITE",
+  "efx": true,
+  "version": "0.2",
+  "params": [
+   "TRK",
+   "BITS",
+   "RATE",
+   "DRIV",
+   "TONE",
+   "MIX",
+   "ENV",
+   "DEC"
+  ]
+ },
+ {
+  "tag": "RN",
+  "name": "RESSONATOR",
+  "efx": true,
+  "version": "0.2",
+  "params": [
+   "PTCH",
+   "CHRD",
+   "DEC",
+   "DAMP",
+   "DTUN",
+   "IN",
+   "MIX",
+   "TRK"
+  ]
+ }
+]

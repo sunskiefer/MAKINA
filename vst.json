@@ -1,0 +1,20 @@
+{
+  "name": "MAKINA",
+  "vendor": "L'Cronx",
+  "uid": "AnMk",
+  "version": 1002,
+  "so": "makina.so",
+  "params": "params.json",
+  "layout": "layout.conf",
+  "cc": false,
+  "nrpn": false,
+  "programs": {
+    "param": "kit"
+  },
+  "defines": {
+    "HAS_DISPLAY_REV": 1,
+    "HAS_HOST_TIME": 1,
+    "SAMPLE_ACCURATE": 1,
+    "PARAM_TEXT_MAX": 64
+  }
+}
