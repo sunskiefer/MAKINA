@@ -1,11 +1,11 @@
 # MAKINA
 
-A 16-track groovebox for the Akai Force and MPC (MPC OS, VST2, ARMv7) by L'Cronx, built from the **Machinedrum USR
+A 16-track groovebox for the Akai Force and MPC (MPC OS, VST2, ARMv7 and aarch64) by L'Cronx, built from the **Machinedrum USR
 machines by Rafael Cruz** ([Machinedrum-USR-byDrelva](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva), GPL-3.0):
 13 synths and 7 effects, each one in its pure state. The pages and the step sequencer follow LXRXXL ZYNTH.
 The idea came from Sam Rocco.
 
-**Status: 0.1.3 (0.1.2 repackaged for the catalog; the plugin is unchanged). 0.1.2 runs on an Akai Force: tested there by its author on 2026-12-03.**
+**Status: 0.1.4 (the plugin plays as 0.1.2). It now comes for both generations of MPC: a 32-bit ARMv7 build (the Force and the other 32-bit MPCs) and a 64-bit aarch64 build (MPC Live III, XL, One G2, Key 37 G2), plus an SDK zip for MPC OS 3.10.1 and later. 0.1.2 runs on an Akai Force: tested there by its author on 2026-12-03. The aarch64 build has not been run on a device yet.**
 
 **[User guide](docs/USER_GUIDE.md)**: every control, every synth and effect and what shapes its sound, recipes. · [Changelog](CHANGELOG.md)
 
@@ -62,6 +62,7 @@ Unpack the release zip, copy the folder to the device and run `install.sh` as ro
 
     pip install ziglang pillow numpy scipy
     ./build.sh            # -> build/package/L'Cronx - VST - MAKINA/  (skin + makina.so, ARMv7, glibc 2.31)
+    ARCH=aarch64 ./build.sh   # -> build/package-aarch64/...  (Gen2, 64-bit)
     test/run_tests.sh     # offline tests (USR=<Rafael's repository> also runs the sample-for-sample comparison)
 
 The machines' C (`src/machines/machines_gen.c`) is made by `tools/gen_machines.py` from Rafael's repository.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.4 (2026-12-04)
+
+For the new MPC OS and the next generation of MPC. The plugin plays exactly as 0.1.2.
+
+- New 64-bit aarch64 build for the Gen2 MPCs (MPC Live III, XL, One G2, Key 37 G2), next to the 32-bit ARMv7 one
+  (`MAKINA-0.1.4-mpc-armv7.zip`, `MAKINA-0.1.4-mpc-aarch64.zip`). Not run on a Gen2 device yet.
+- New `MAKINA-0.1.4-mpc-sdk.zip` for MPC OS 3.10.1 and later: one folder for every MPC, with both builds in it.
+- `ARCH=aarch64 ./build.sh` builds the Gen2 one.
+
 ## 0.1.3 (2026-12-04)
 
 Packaging only: the plugin plays exactly as 0.1.2.
