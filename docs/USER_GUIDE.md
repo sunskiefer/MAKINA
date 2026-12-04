@@ -480,4 +480,3 @@ The little screens show the knob's real name for the track or effect in use, for
 - Saving your own sounds to slots (the panel has no SAVE key yet); your sounds are kept in the MPC project.
 - An effect's own step pattern: the effects take a trig on every beat.
 - CRUSHER's dither settings and the effects' own source pickers: the mixer's sends take their place.
-- This version has been tested offline only; 0.1.0 and 0.1.1 were run on a Force.
