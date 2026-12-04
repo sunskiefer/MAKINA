@@ -5,7 +5,7 @@ machines by Rafael Cruz** ([Machinedrum-USR-byDrelva](https://github.com/Zzzzzpt
 13 synths and 7 effects, each one in its pure state. The pages and the step sequencer follow LXRXXL ZYNTH.
 The idea came from Sam Rocco.
 
-**Status: 0.1.2. Runs on an Akai Force: tested there by its author on 2026-12-03, along with 0.1.0 and 0.1.1.**
+**Status: 0.1.3 (0.1.2 repackaged for the catalog; the plugin is unchanged). 0.1.2 runs on an Akai Force: tested there by its author on 2026-12-03.**
 
 **[User guide](docs/USER_GUIDE.md)**: every control, every synth and effect and what shapes its sound, recipes. · [Changelog](CHANGELOG.md)
 

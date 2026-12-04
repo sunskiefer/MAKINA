@@ -1,4 +1,4 @@
-# MAKINA user guide (0.1.2)
+# MAKINA user guide (0.1.3)
 
 MAKINA is a 16-track groovebox for the Akai Force and MPC. Each track holds one of 13 synths from Rafael Cruz's
 Machinedrum USR machines. His 7 effects are always there beside the tracks, and every track has a send to each of them.
@@ -475,7 +475,7 @@ The little screens show the knob's real name for the track or effect in use, for
 - **A selector moves slowly**: that is on purpose. Machine, VOICE track and FX selectors move one step every quarter
   second so they cannot race through the list.
 
-## Not in 0.1.2
+## Not in 0.1.3
 
 - Saving your own sounds to slots (the panel has no SAVE key yet); your sounds are kept in the MPC project.
 - An effect's own step pattern: the effects take a trig on every beat.

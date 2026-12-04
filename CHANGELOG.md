@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.3 (2026-12-04)
+
+Packaging only: the plugin plays exactly as 0.1.2.
+
+- The zip is made with the catalog's current release tool: it carries `plugin.json` (so MPC OS 3.10.1 and later list it
+  from a VST2 Plugins folder) and the current install scripts.
+- The GPL-3.0 licence text and the notice travel inside the zip, next to the plugin.
+- New front page screenshot.
+
 ## 0.1.2 (2026-12-03)
 
 Fixes for what the first runs on a Force showed (0.1.1).
